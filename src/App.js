@@ -1,8 +1,8 @@
-import { useState, useRef, useEffect, useCallback } from "react";
+import { useState, useRef } from "react";
 
 // ─── CONFIG ──────────────────────────────────────────────────────────────────
 const OPENAI_API_KEY = process.env.REACT_APP_OPENAI_API_KEY;
-const GOOGLE_CLIENT_ID = process.env.REACT_APP_GOOGLE_CLIENT_ID;
+
 
 // ─── THEME ───────────────────────────────────────────────────────────────────
 const C = {
